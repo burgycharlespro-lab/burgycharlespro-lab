@@ -9,7 +9,7 @@
 
 Élève césuré ingénieur généraliste à Centrale Lyon, actuellement en stage chez ADEN Immo, à Berlin où je travaille sur l'automatisation de nombreux processus via n8n ainsi que sur l'intégration de l'IA afin de fluidifier un maximum de processus.
 
-En parallèle de ce stage, je me forme à l'ingénierie IA en construisant 5 projets sur mon temps libre. Mon objectif est de faire un ensemble de tests pour m'approprier un ensemble de concepts fondamentaux à l'usage conscient de l'IA.
+En parallèle de ce stage, je me forme à l'ingénierie IA en construisant 6 projets sur mon temps libre. Mon objectif est de faire un ensemble de tests pour m'approprier un ensemble de concepts fondamentaux à l'usage conscient de l'IA.
 
 ## Mes missions :
 
@@ -20,7 +20,7 @@ En parallèle de ce stage, je me forme à l'ingénierie IA en construisant 5 pro
 
 Je travaille aussi sur des contenus pour ADEN Immo, qui rejoindront ce portfolio à la fin du stage.
 
-## Mes 5 projets initiaux
+## Mes projets
 
 Dans l'ordre. Chacun est censé réutiliser ce que le précédent enseigne, puis permettre de construire de nouveaux savoir-faire.
 
@@ -31,6 +31,7 @@ Dans l'ordre. Chacun est censé réutiliser ce que le précédent enseigne, puis
 | 3 | [Agent supersonique](https://github.com/burgycharlespro-lab/03-agent-supersonique) | Écoulements compressibles | Appel d'outils, boucle d'agent, garde-fous, serveur MCP | À démarrer |
 | 4 | [Escrime, de la vidéo à une API](https://github.com/burgycharlespro-lab/04-escrime-video) | Escrime | Vision, apprentissage classique, API web, tests automatiques | À démarrer |
 | 5 | [Jeu de figurines](https://github.com/burgycharlespro-lab/05-jeu-figurines) | Jeux de plateau | Agents avec état, multi-agents, banc d'essai | À démarrer |
+| 6 | [Univers visuel et IA générative](https://github.com/burgycharlespro-lab/06-univers-visuel-ia) | Jeu vidéo | Diffusion, entraînement de LoRA sur 8 Go, ComfyUI piloté en Python, interface Gradio | À démarrer |
 
 ```mermaid
 flowchart LR
@@ -38,6 +39,7 @@ flowchart LR
     P2 --> P3["3 · Agent et outils"]
     P3 --> P4["4 · Vision et API web"]
     P4 --> P5["5 · Multi-agents et banc d'essai"]
+    P5 --> P6["6 · Images et LoRA"]
 ```
 
 Les guides communs (installation, choix des modèles, architecture, évaluation) sont dans [00-guides](https://github.com/burgycharlespro-lab/00-guides).
